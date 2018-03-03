@@ -18,9 +18,13 @@ WIKI LINK : https://github.com/sushmanthmakkena/icP-7/wiki/icP-7
 
 ***
 
-The aim of this tutorial 
+The aim of this tutorial is to create an ionic application. The Application has plugins like firebase Authentication and camera. When user gets registered with the application the details of the user are stored in firebase account. After registration the user gets login the application and he/she was directed the main activity of the page where the user can find the camera symbol. By taking the picture the image is stored in the fire base database.
+
+After coding the application run the ionic serve in command prompt after changing the directory to application path.
 
 ![](https://github.com/pondurivenkatesh9/icp7/blob/master/documentation/01%20ionic%20serve.png)
+
+
 
 ![](https://github.com/pondurivenkatesh9/icp7/blob/master/documentation/02%20registering%20the%20application.png)
 
